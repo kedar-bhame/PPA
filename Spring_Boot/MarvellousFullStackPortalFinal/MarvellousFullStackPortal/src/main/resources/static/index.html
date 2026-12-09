@@ -41,7 +41,7 @@
             const URL = "/batches";
 
             // Create -> POST
-            async function add Batch()
+            async function addBatch()
             {
                 let batch = {
                     name : document.getElementById("batchName").value,
@@ -63,7 +63,7 @@
             async function getBatches()
             {
                 let response = await fetch(URL);
-                show Response(response);
+                showResponse(response);
             }
 
             // READ -> GET
