@@ -8,3 +8,11 @@ public interface BatchEntryRepository extends MongoRepository<BatchEntry, Object
 {
     // Nothing
 }
+
+
+
+
+
+
+
+
